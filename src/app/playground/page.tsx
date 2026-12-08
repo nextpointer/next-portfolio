@@ -9,6 +9,11 @@ type Link = {
 
 const Links: Link[] = [
   {
+    title: "Canvas",
+    description: "Infinite drawing canvas",
+    link:"https://canvas.nextpointer.dev"
+  },
+  {
     title: "Color Wars",
     description: "Multiplayer chain-reaction game",
     link:"https://color-wars.nextpointer.dev"
